@@ -1,0 +1,8 @@
+# DESCRIPCION INMUEBLE
+
+[PLANTILLA BASE]
+
+Archivo: partials/inmueble/descripcion_inmueble.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

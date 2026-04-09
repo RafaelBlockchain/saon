@@ -1,0 +1,8 @@
+# COMPARECENCIA APODERADO
+
+[PLANTILLA BASE]
+
+Archivo: partials/comparecencia/comparecencia_apoderado.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,58 @@
+{
+  "tipo_documento": "Acción de Cumplimiento",
+  "jurisdiccion": "Administrativo/Civil",
+  "secciones": {
+    "despacho": {
+      "juez_administrativo": "",
+      "ciudad": "",
+      "reparto": true
+    },
+    "accionada": {
+      "nombre_entidad": ""
+    },
+    "accionante": {
+      "nombre": "",
+      "tipo_documento": "CC",
+      "numero_documento": "",
+      "lugar_expedicion": "",
+      "actua_en_nombre_propio": true
+    },
+    "ley_o_acto_incumplido": {
+      "tipo_norma": "",
+      "entidad_que_expidio": "",
+      "requiere_copia_acto_administrativo": null,
+      "articulos_incumplidos": []
+    },
+    "fundamentos_de_hecho": [
+      ""
+    ],
+    "fundamentos_de_derecho": [
+      "Artículo 87 de la Constitución Política de Colombia",
+      "Ley 393 de 1997"
+    ],
+    "pretensiones": [
+      ""
+    ],
+    "pruebas": [
+      ""
+    ],
+    "anexos": [
+      "Fotocopia de la cédula de ciudadanía",
+      "Documentos relacionados en la sección de pruebas",
+      "Copia del acto administrativo (si aplica)"
+    ],
+    "declaracion_juramentada": "No he acudido a otra instancia judicial por los mismos hechos, normas y autoridad.",
+    "notificaciones": {
+      "accionante": {
+        "direccion": "",
+        "ciudad": "",
+        "correo_electronico": "",
+        "telefono": ""
+      },
+      "accionada": {
+        "direccion_o_correo_notificacion": ""
+      }
+    }
+  },
+  "fuente": "Plantilla extraída del archivo subido"
+}

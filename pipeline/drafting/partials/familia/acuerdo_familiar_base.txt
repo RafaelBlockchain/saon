@@ -1,0 +1,8 @@
+# ACUERDO FAMILIAR BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/familia/acuerdo_familiar_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

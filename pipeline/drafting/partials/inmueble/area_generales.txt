@@ -1,0 +1,8 @@
+# AREA GENERALES
+
+[PLANTILLA BASE]
+
+Archivo: partials/inmueble/area_generales.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

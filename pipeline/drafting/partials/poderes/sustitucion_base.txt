@@ -1,0 +1,8 @@
+# SUSTITUCION BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/poderes/sustitucion_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# COMPARECENCIA HEREDEROS
+
+[PLANTILLA BASE]
+
+Archivo: partials/sucesiones/comparecencia_herederos.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

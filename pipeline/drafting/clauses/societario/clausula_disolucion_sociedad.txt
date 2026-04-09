@@ -1,0 +1,8 @@
+# CLAUSULA DISOLUCION SOCIEDAD
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_disolucion_sociedad.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

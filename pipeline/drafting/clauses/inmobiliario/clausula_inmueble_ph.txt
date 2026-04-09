@@ -1,0 +1,8 @@
+# CLAUSULA INMUEBLE PH
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_inmueble_ph.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

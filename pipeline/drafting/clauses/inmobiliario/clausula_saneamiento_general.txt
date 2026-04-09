@@ -1,0 +1,8 @@
+# CLAUSULA SANEAMIENTO GENERAL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_saneamiento_general.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

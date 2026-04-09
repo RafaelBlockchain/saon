@@ -1,0 +1,8 @@
+# CLAUSULA GANANCIALES
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_gananciales.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

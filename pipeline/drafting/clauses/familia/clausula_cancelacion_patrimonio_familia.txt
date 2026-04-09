@@ -1,0 +1,8 @@
+# CLAUSULA CANCELACION PATRIMONIO FAMILIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_cancelacion_patrimonio_familia.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

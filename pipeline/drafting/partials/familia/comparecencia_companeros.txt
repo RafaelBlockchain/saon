@@ -1,0 +1,8 @@
+# COMPARECENCIA COMPANEROS
+
+[PLANTILLA BASE]
+
+Archivo: partials/familia/comparecencia_companeros.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

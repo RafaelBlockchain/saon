@@ -1,0 +1,21 @@
+{
+  "tipo": "demanda_consumidor",
+  "demandante": {
+    "nombre": "",
+    "identificacion": "",
+    "direccion": "",
+    "telefono": "",
+    "email": ""
+  },
+  "empresa": "",
+  "hechos": [],
+  "pretensiones": [],
+  "juramento_estimatorio": {
+    "valor_total": 0,
+    "detalle": []
+  },
+  "fundamentos_derecho": [],
+  "pruebas": [],
+  "cuantia": "",
+  "notificaciones": {}
+}

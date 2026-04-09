@@ -1,0 +1,8 @@
+# CLAUSULA GASTOS COMPRADOR
+
+[PLANTILLA BASE]
+
+Archivo: clauses/comunes/clausula_gastos_comprador.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

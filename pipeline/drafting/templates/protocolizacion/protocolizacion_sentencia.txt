@@ -1,0 +1,8 @@
+# PROTOCOLIZACION SENTENCIA
+
+[PLANTILLA BASE]
+
+Archivo: templates/protocolizacion/protocolizacion_sentencia.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

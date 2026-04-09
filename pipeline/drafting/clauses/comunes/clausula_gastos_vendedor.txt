@@ -1,0 +1,8 @@
+# CLAUSULA GASTOS VENDEDOR
+
+[PLANTILLA BASE]
+
+Archivo: clauses/comunes/clausula_gastos_vendedor.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

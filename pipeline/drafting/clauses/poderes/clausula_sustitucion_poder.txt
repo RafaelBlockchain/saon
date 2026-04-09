@@ -1,0 +1,8 @@
+# CLAUSULA SUSTITUCION PODER
+
+[PLANTILLA BASE]
+
+Archivo: clauses/poderes/clausula_sustitucion_poder.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

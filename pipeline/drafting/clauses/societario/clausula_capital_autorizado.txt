@@ -1,0 +1,8 @@
+# CLAUSULA CAPITAL AUTORIZADO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_capital_autorizado.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

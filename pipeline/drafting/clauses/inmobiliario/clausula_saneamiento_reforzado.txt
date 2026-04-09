@@ -1,0 +1,8 @@
+# CLAUSULA SANEAMIENTO REFORZADO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_saneamiento_reforzado.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

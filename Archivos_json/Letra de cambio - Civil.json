@@ -1,0 +1,81 @@
+{
+  "tipo_documento": "Letra de cambio",
+  "jurisdiccion": "Civil",
+  "campos": [
+    {
+      "clave": "fecha_suscripcion",
+      "descripcion": "Fecha de suscripción de la letra de cambio"
+    },
+    {
+      "clave": "numero_letra",
+      "descripcion": "Número de la letra de cambio"
+    },
+    {
+      "clave": "valor_total_numeros",
+      "descripcion": "Valor total de lo adeudado en números"
+    },
+    {
+      "clave": "deudor_nombre",
+      "descripcion": "Nombre de la persona que debe pagar y acepta la orden"
+    },
+    {
+      "clave": "fecha_vencimiento",
+      "descripcion": "Fecha de vencimiento o pago"
+    },
+    {
+      "clave": "ciudad_pago",
+      "descripcion": "Ciudad donde se pagará el valor adeudado"
+    },
+    {
+      "clave": "beneficiario_nombre",
+      "descripcion": "Nombre del beneficiario o acreedor original"
+    },
+    {
+      "clave": "valor_deuda_letras",
+      "descripcion": "Valor de la deuda en letras"
+    },
+    {
+      "clave": "valor_deuda_numeros",
+      "descripcion": "Valor de la deuda en números"
+    },
+    {
+      "clave": "numero_cuotas",
+      "descripcion": "Número de cuotas; si es pago único indicar 'una'"
+    },
+    {
+      "clave": "valor_cuota",
+      "descripcion": "Valor de cada cuota"
+    },
+    {
+      "clave": "tasa_interes_letras",
+      "descripcion": "Valor en letras de la tasa de interés"
+    },
+    {
+      "clave": "tasa_interes_mensual_numeros",
+      "descripcion": "Valor en números de la tasa de interés mensual"
+    },
+    {
+      "clave": "obligados",
+      "descripcion": "Personas que deben pagar y aceptan la orden",
+      "tipo": "array",
+      "items": {
+        "cc_o_nit": "",
+        "firma": ""
+      }
+    },
+    {
+      "clave": "girador_firma",
+      "descripcion": "Firma de quien da la orden y crea el título"
+    },
+    {
+      "clave": "direcciones_aceptantes",
+      "descripcion": "Dirección y teléfono de las personas que deben pagar",
+      "tipo": "array",
+      "items": {
+        "direccion": "",
+        "telefono": ""
+      }
+    }
+  ],
+  "fuente": "Plantilla extraída del archivo subido"
+}

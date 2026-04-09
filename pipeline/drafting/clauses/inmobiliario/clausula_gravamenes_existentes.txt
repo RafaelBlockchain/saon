@@ -1,0 +1,8 @@
+# CLAUSULA GRAVAMENES EXISTENTES
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_gravamenes_existentes.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

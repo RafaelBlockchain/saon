@@ -1,0 +1,8 @@
+# CLAUSULA ESCISION SOCIETARIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_escision_societaria.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

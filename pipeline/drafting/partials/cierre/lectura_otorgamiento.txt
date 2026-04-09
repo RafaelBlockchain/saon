@@ -1,0 +1,8 @@
+# LECTURA OTORGAMIENTO
+
+[PLANTILLA BASE]
+
+Archivo: partials/cierre/lectura_otorgamiento.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

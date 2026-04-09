@@ -1,0 +1,8 @@
+# REFORMA ESTATUTARIA BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/societario/reforma_estatutaria_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

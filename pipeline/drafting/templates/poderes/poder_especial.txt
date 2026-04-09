@@ -1,0 +1,8 @@
+# PODER ESPECIAL
+
+[PLANTILLA BASE]
+
+Archivo: templates/poderes/poder_especial.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

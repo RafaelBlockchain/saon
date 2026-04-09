@@ -1,0 +1,8 @@
+# REVOCATORIA BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/poderes/revocatoria_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

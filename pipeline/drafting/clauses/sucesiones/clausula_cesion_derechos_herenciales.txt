@@ -1,0 +1,8 @@
+# CLAUSULA CESION DERECHOS HERENCIALES
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_cesion_derechos_herenciales.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

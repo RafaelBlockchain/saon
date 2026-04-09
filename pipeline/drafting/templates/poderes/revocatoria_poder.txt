@@ -1,0 +1,8 @@
+# REVOCATORIA PODER
+
+[PLANTILLA BASE]
+
+Archivo: templates/poderes/revocatoria_poder.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

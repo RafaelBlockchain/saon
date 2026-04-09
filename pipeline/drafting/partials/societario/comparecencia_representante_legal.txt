@@ -1,0 +1,8 @@
+# COMPARECENCIA REPRESENTANTE LEGAL
+
+[PLANTILLA BASE]
+
+Archivo: partials/societario/comparecencia_representante_legal.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

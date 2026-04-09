@@ -1,0 +1,8 @@
+# CLAUSULA CAPITAL SUSCRITO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_capital_suscrito.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# CAPITAL BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/societario/capital_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

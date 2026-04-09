@@ -1,0 +1,8 @@
+# IDENTIFICACION HIJOS
+
+[PLANTILLA BASE]
+
+Archivo: partials/familia/identificacion_hijos.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

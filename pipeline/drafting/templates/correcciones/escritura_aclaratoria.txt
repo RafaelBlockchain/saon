@@ -1,0 +1,8 @@
+# ESCRITURA ACLARATORIA
+
+[PLANTILLA BASE]
+
+Archivo: templates/correcciones/escritura_aclaratoria.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

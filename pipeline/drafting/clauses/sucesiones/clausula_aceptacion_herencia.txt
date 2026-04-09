@@ -1,0 +1,8 @@
+# CLAUSULA ACEPTACION HERENCIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_aceptacion_herencia.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

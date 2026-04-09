@@ -1,0 +1,20 @@
+{
+  "tipo": "notarial",
+  "acreedor": {
+    "nombre": "",
+    "identificacion": "",
+    "direccion": "",
+    "telefono": "",
+    "email": ""
+  },
+  "deudor": {
+    "nombre": "",
+    "identificacion": "",
+    "direccion": "",
+    "telefono": "",
+    "email": ""
+  },
+  "inmueble": {},
+  "valor": 0,
+  "estado": "cancelada"
+}

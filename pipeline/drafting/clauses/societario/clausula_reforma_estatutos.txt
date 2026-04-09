@@ -1,0 +1,8 @@
+# CLAUSULA REFORMA ESTATUTOS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_reforma_estatutos.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

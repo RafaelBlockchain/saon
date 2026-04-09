@@ -1,0 +1,8 @@
+# CLAUSULA FORMA PAGO CHEQUE
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_forma_pago_cheque.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

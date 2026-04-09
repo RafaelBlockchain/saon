@@ -1,0 +1,8 @@
+# LINDEROS GENERALES
+
+[PLANTILLA BASE]
+
+Archivo: partials/inmueble/linderos_generales.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

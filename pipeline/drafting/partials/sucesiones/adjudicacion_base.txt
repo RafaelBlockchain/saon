@@ -1,0 +1,8 @@
+# ADJUDICACION BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/sucesiones/adjudicacion_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

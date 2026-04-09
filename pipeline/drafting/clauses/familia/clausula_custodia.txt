@@ -1,0 +1,8 @@
+# CLAUSULA CUSTODIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_custodia.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,14 @@
+{
+  "tipo": "notarial",
+  "persona": {
+    "nombre": "",
+    "identificacion": "",
+    "direccion": "",
+    "telefono": "",
+    "email": ""
+  },
+  "sexo_actual": "",
+  "nuevo_sexo": "",
+  "registro_civil": "",
+  "anexos": []
+}

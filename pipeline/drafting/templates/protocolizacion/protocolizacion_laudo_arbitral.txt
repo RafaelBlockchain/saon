@@ -1,0 +1,8 @@
+# PROTOCOLIZACION LAUDO ARBITRAL
+
+[PLANTILLA BASE]
+
+Archivo: templates/protocolizacion/protocolizacion_laudo_arbitral.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

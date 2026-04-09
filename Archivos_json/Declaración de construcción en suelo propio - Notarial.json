@@ -1,0 +1,77 @@
+{
+  "tipo_documento": "Escritura pública - Declaración de construcción en suelo propio",
+  "jurisdiccion": "Notarial/Inmobiliario",
+  "secciones": {
+    "escritura": {
+      "numero": "",
+      "fecha_otorgamiento": "",
+      "notaria": "Notaría 80 del Círculo de Bogotá D.C.",
+      "codigo_notarial": ""
+    },
+    "inmueble": {
+      "matricula_inmobiliaria": "",
+      "cedula_catastral": "",
+      "ubicacion_predio": "",
+      "urbano_o_rural": "",
+      "direccion_catastral": ""
+    },
+    "acto": {
+      "naturaleza_juridica": "Declaración de construcción en suelo propio",
+      "valor_acto": ""
+    },
+    "otorgantes": [
+      {
+        "nombre": "",
+        "identificacion": "",
+        "expedida_en": "",
+        "estado_civil": ""
+      }
+    ],
+    "titulo_antecedente": {
+      "escritura_numero": "",
+      "fecha": "",
+      "notaria_origen": "",
+      "folio_matricula": "",
+      "oficina_registro": "",
+      "descripcion_inmueble": "",
+      "linderos_generales": "",
+      "linderos_especiales": ""
+    },
+    "licencia_construccion": {
+      "numero": "",
+      "fecha_expedicion": "",
+      "fecha_ejecutoria": "",
+      "curaduria_urbana": "",
+      "dependencias": ""
+    },
+    "avaluo_construccion": "",
+    "declaraciones_legales": [
+      "Precio real sin pactos privados",
+      "Bienes adquiridos por medios lícitos",
+      "Advertencias de lectura, corrección y registro"
+    ],
+    "gastos": {
+      "retencion_fuente": "",
+      "derechos_notariales": "",
+      "superintendencia": "",
+      "fondo_nacional_notariado": "",
+      "iva": ""
+    },
+    "firmas": {
+      "otorgantes": [
+        {
+          "nombre": "",
+          "cc": "",
+          "direccion": "",
+          "telefono": "",
+          "estado_civil": "",
+          "celular": "",
+          "actividad_economica": "",
+          "correo_electronico": ""
+        }
+      ],
+      "notario": "Ana Clemencia Silva Nigrinis"
+    }
+  },
+  "fuente": "Plantilla extraída del PDF subido"
+}

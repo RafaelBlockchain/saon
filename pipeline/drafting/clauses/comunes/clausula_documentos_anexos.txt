@@ -1,0 +1,8 @@
+# CLAUSULA DOCUMENTOS ANEXOS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/comunes/clausula_documentos_anexos.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

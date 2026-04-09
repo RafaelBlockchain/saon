@@ -1,0 +1,8 @@
+# CLAUSULA INVENTARIO SUCESORAL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_inventario_sucesoral.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

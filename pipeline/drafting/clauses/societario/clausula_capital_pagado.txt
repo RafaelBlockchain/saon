@@ -1,0 +1,8 @@
+# CLAUSULA CAPITAL PAGADO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_capital_pagado.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

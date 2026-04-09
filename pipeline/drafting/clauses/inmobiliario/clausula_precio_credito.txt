@@ -1,0 +1,8 @@
+# CLAUSULA PRECIO CREDITO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_precio_credito.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

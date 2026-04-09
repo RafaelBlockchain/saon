@@ -1,0 +1,8 @@
+# CLAUSULA CUMPLIMIENTO CONCILIACION
+
+[PLANTILLA BASE]
+
+Archivo: clauses/protocolizacion/clausula_cumplimiento_conciliacion.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

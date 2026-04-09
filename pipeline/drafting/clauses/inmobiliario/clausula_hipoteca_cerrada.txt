@@ -1,0 +1,8 @@
+# CLAUSULA HIPOTECA CERRADA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_hipoteca_cerrada.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

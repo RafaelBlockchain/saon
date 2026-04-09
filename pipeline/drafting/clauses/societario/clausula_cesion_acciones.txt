@@ -1,0 +1,8 @@
+# CLAUSULA CESION ACCIONES
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_cesion_acciones.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

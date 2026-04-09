@@ -1,0 +1,8 @@
+# CLAUSULA TRADICION ENTREGA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_tradicion_entrega.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

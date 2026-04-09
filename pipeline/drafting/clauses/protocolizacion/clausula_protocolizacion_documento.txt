@@ -1,0 +1,8 @@
+# CLAUSULA PROTOCOLIZACION DOCUMENTO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/protocolizacion/clausula_protocolizacion_documento.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

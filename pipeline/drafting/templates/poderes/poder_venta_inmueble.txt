@@ -1,0 +1,8 @@
+# PODER VENTA INMUEBLE
+
+[PLANTILLA BASE]
+
+Archivo: templates/poderes/poder_venta_inmueble.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

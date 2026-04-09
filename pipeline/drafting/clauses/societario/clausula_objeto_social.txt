@@ -1,0 +1,8 @@
+# CLAUSULA OBJETO SOCIAL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_objeto_social.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

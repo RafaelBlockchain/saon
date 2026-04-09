@@ -1,0 +1,8 @@
+# CLAUSULA FUSION SOCIETARIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_fusion_societaria.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

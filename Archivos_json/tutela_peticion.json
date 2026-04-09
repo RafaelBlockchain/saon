@@ -1,0 +1,19 @@
+{
+  "tipo": "tutela",
+  "accionante": {
+    "nombre": "",
+    "identificacion": "",
+    "direccion": "",
+    "telefono": "",
+    "email": ""
+  },
+  "accionado": "",
+  "derechos_vulnerados": [
+    "peticion"
+  ],
+  "hechos": [],
+  "fundamentos": [],
+  "pretensiones": [],
+  "pruebas": [],
+  "anexos": []
+}

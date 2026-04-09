@@ -1,0 +1,8 @@
+# IDENTIFICACION INMUEBLE PH
+
+[PLANTILLA BASE]
+
+Archivo: partials/inmueble/identificacion_inmueble_ph.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

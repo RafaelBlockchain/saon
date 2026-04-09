@@ -1,0 +1,8 @@
+# CLAUSULA ADJUDICACION CONYUGAL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_adjudicacion_conyugal.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# ENCABEZADO PROTOCOLO
+
+[PLANTILLA BASE]
+
+Archivo: partials/comunes/encabezado_protocolo.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

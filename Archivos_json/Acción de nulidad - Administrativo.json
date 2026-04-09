@@ -1,0 +1,55 @@
+{
+  "tipo_documento": "Acción de Nulidad",
+  "jurisdiccion": "Administrativo",
+  "secciones": {
+    "encabezado": {
+      "ciudad": "",
+      "fecha": "",
+      "despacho": "Juez Administrativo (Reparto) o Tribunal Administrativo"
+    },
+    "demandante": {
+      "nombre": "",
+      "numero_documento": "",
+      "domicilio_ciudad": "",
+      "direccion_domicilio": ""
+    },
+    "acto_administrativo_demandado": [
+      ""
+    ],
+    "hechos": [
+      ""
+    ],
+    "fundamento_de_derecho": {
+      "normas_violadas": [
+        ""
+      ],
+      "concepto_de_violacion": [
+        ""
+      ]
+    },
+    "peticion": {
+      "principal": "Declarar la nulidad del acto administrativo demandado"
+    },
+    "pruebas": [
+      ""
+    ],
+    "anexos": [
+      "Solicitud de suspensión provisional (si aplica)"
+    ],
+    "cuantia": "Sin contenido económico",
+    "notificaciones": {
+      "entidad_demandada": {
+        "direccion": "",
+        "ciudad": "",
+        "telefono": ""
+      },
+      "demandante": {
+        "direccion": "",
+        "ciudad": "",
+        "telefono": "",
+        "secretaria_del_despacho": true
+      }
+    }
+  },
+  "fuente": "Plantilla extraída del archivo subido"
+}

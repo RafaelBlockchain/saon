@@ -1,0 +1,8 @@
+# CLAUSULA FACULTADES SOCIETARIAS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/poderes/clausula_facultades_societarias.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

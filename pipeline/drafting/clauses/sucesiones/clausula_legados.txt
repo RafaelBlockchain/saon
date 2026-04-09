@@ -1,0 +1,8 @@
+# CLAUSULA LEGADOS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_legados.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

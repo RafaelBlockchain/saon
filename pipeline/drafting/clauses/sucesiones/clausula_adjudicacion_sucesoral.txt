@@ -1,0 +1,8 @@
+# CLAUSULA ADJUDICACION SUCESORAL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_adjudicacion_sucesoral.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

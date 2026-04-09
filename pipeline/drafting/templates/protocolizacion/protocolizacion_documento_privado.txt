@@ -1,0 +1,8 @@
+# PROTOCOLIZACION DOCUMENTO PRIVADO
+
+[PLANTILLA BASE]
+
+Archivo: templates/protocolizacion/protocolizacion_documento_privado.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

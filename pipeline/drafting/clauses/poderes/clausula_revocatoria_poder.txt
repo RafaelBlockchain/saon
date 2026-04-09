@@ -1,0 +1,8 @@
+# CLAUSULA REVOCATORIA PODER
+
+[PLANTILLA BASE]
+
+Archivo: clauses/poderes/clausula_revocatoria_poder.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# CLAUSULA AVALUOS SUCESORALES
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_avaluos_sucesorales.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# CUMPLIMIENTO SENTENCIA CONCILIACION
+
+[PLANTILLA BASE]
+
+Archivo: templates/protocolizacion/cumplimiento_sentencia_conciliacion.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

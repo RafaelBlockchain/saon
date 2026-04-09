@@ -1,0 +1,11 @@
+{encabezado_escritura}
+
+{comparecencia}
+
+{declaraciones}
+
+{facultades}
+
+{lectura_otorgamiento}
+
+{firmas}

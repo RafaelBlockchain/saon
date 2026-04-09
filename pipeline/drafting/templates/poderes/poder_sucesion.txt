@@ -1,0 +1,8 @@
+# PODER SUCESION
+
+[PLANTILLA BASE]
+
+Archivo: templates/poderes/poder_sucesion.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

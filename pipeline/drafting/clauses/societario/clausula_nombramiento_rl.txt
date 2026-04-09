@@ -1,0 +1,8 @@
+# CLAUSULA NOMBRAMIENTO RL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_nombramiento_rl.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

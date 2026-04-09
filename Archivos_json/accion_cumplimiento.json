@@ -1,0 +1,18 @@
+{
+  "tipo": "demanda",
+  "accionante": {
+    "nombre": "",
+    "identificacion": "",
+    "direccion": "",
+    "telefono": "",
+    "email": ""
+  },
+  "accionado": "",
+  "norma_incumplida": [],
+  "hechos": [],
+  "fundamentos_derecho": [],
+  "pretensiones": [],
+  "pruebas": [],
+  "anexos": [],
+  "notificaciones": {}
+}

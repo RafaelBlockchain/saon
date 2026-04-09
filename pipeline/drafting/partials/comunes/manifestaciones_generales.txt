@@ -1,0 +1,8 @@
+# MANIFESTACIONES GENERALES
+
+[PLANTILLA BASE]
+
+Archivo: partials/comunes/manifestaciones_generales.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# CLAUSULA FACULTADES GENERALES
+
+[PLANTILLA BASE]
+
+Archivo: clauses/poderes/clausula_facultades_generales.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

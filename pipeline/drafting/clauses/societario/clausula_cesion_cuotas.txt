@@ -1,0 +1,8 @@
+# CLAUSULA CESION CUOTAS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_cesion_cuotas.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

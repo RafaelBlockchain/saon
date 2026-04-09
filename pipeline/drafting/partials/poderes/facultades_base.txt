@@ -1,0 +1,8 @@
+# FACULTADES BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/poderes/facultades_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

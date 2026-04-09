@@ -1,0 +1,8 @@
+# CLAUSULA AUTORIZACION DATOS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/comunes/clausula_autorizacion_datos.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

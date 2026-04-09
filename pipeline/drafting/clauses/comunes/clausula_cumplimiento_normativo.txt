@@ -1,0 +1,8 @@
+# CLAUSULA CUMPLIMIENTO NORMATIVO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/comunes/clausula_cumplimiento_normativo.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

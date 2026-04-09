@@ -1,0 +1,8 @@
+# FIRMAS NOTARIALES
+
+[PLANTILLA BASE]
+
+Archivo: partials/cierre/firmas_notariales.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

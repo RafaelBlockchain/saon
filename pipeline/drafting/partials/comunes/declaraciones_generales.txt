@@ -1,0 +1,8 @@
+# DECLARACIONES GENERALES
+
+[PLANTILLA BASE]
+
+Archivo: partials/comunes/declaraciones_generales.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

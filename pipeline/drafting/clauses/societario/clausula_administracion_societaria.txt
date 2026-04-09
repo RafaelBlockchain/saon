@@ -1,0 +1,8 @@
+# CLAUSULA ADMINISTRACION SOCIETARIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_administracion_societaria.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

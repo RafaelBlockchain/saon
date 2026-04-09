@@ -1,0 +1,8 @@
+# COMPARECENCIA PODERES
+
+[PLANTILLA BASE]
+
+Archivo: partials/poderes/comparecencia_poderes.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

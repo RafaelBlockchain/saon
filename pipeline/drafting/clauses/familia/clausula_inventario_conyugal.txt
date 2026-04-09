@@ -1,0 +1,8 @@
+# CLAUSULA INVENTARIO CONYUGAL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_inventario_conyugal.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# CLAUSULA PATRIMONIO FAMILIA ACTIVO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_patrimonio_familia_activo.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

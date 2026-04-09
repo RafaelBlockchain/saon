@@ -1,0 +1,8 @@
+# FIRMAS CON TESTIGOS
+
+[PLANTILLA BASE]
+
+Archivo: partials/cierre/firmas_con_testigos.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

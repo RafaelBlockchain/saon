@@ -1,0 +1,8 @@
+# CLAUSULA RESERVA REVISION HUMANA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/comunes/clausula_reserva_revision_humana.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

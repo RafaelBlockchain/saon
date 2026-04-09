@@ -1,0 +1,8 @@
+# CLAUSULA REPRESENTACION LEGAL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_representacion_legal.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

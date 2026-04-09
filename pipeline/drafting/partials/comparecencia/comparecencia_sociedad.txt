@@ -1,0 +1,8 @@
+# COMPARECENCIA SOCIEDAD
+
+[PLANTILLA BASE]
+
+Archivo: partials/comparecencia/comparecencia_sociedad.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

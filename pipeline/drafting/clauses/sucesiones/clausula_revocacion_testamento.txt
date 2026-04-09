@@ -1,0 +1,8 @@
+# CLAUSULA REVOCACION TESTAMENTO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_revocacion_testamento.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

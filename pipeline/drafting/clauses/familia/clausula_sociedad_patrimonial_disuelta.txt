@@ -1,0 +1,8 @@
+# CLAUSULA SOCIEDAD PATRIMONIAL DISUELTA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_sociedad_patrimonial_disuelta.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

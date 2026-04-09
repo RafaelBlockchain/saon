@@ -1,0 +1,8 @@
+# CORRECCION ESCRITURA ANTERIOR
+
+[PLANTILLA BASE]
+
+Archivo: templates/correcciones/correccion_escritura_anterior.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

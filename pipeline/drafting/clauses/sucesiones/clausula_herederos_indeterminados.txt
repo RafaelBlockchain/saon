@@ -1,0 +1,8 @@
+# CLAUSULA HEREDEROS INDETERMINADOS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/sucesiones/clausula_herederos_indeterminados.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

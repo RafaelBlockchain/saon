@@ -1,0 +1,8 @@
+# TRADICION INMUEBLE
+
+[PLANTILLA BASE]
+
+Archivo: partials/inmueble/tradicion_inmueble.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

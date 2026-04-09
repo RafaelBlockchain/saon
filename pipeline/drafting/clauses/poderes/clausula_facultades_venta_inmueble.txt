@@ -1,0 +1,8 @@
+# CLAUSULA FACULTADES VENTA INMUEBLE
+
+[PLANTILLA BASE]
+
+Archivo: clauses/poderes/clausula_facultades_venta_inmueble.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

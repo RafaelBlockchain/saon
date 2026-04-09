@@ -1,0 +1,96 @@
+{
+  "case_id": "string",
+  "version": "1.0",
+  "source": {
+    "type": "notaria|modelo|publico",
+    "notaria_id": "string|null",
+    "ciudad": "string|null",
+    "pais": "CO"
+  },
+  "acto": {
+    "principal": "string",
+    "subtipo": "string",
+    "categoria": "inmobiliario|familia|societario|sucesion|otros"
+  },
+  "clasificacion": {
+    "complejidad": "baja|media|alta",
+    "riesgo": "bajo|medio|alto",
+    "estado": "exitoso|corregido|observado|rechazado"
+  },
+  "partes": {
+    "vendedores": [],
+    "compradores": [],
+    "otros": []
+  },
+  "representacion": {
+    "hay_apoderado": false,
+    "detalle": []
+  },
+  "inmueble": {
+    "tipo": "apartamento|casa|lote|rural|otro",
+    "regimen": "ph|no_ph",
+    "direccion_tokenizada": "",
+    "matricula_tokenizada": "",
+    "cedula_catastral_tokenizada": "",
+    "area": "",
+    "linderos": ""
+  },
+  "negocio": {
+    "precio": "",
+    "forma_pago": "",
+    "entrega": "",
+    "saneamiento": "",
+    "gastos": "",
+    "origen_fondos": ""
+  },
+  "antecedentes": {
+    "tipo": "compraventa|sucesion|donacion|otro",
+    "detalle": ""
+  },
+  "restricciones": {
+    "hipoteca": false,
+    "patrimonio_familia": false,
+    "afectacion_vivienda": false,
+    "embargos": false,
+    "otros": []
+  },
+  "documentos": {
+    "certificado_libertad": true,
+    "predial": true,
+    "valorizacion": true,
+    "paz_salvo_administracion": true,
+    "otros": []
+  },
+  "estructura_juridica": {
+    "comparecencia": true,
+    "objeto": true,
+    "titulo_antecedente": true,
+    "precio": true,
+    "forma_pago": true,
+    "tradicion": true,
+    "entrega": true,
+    "saneamiento": true,
+    "gastos": true,
+    "origen_fondos": true,
+    "anexos": true,
+    "aceptacion": true,
+    "firmas": true
+  },
+  "alertas": [],
+  "resultado": {
+    "otorgada": true,
+    "registrada": true,
+    "observaciones": []
+  },
+  "texto": {
+    "original": "",
+    "anonimizado": "",
+    "segmentado": {}
+  },
+  "metadata": {
+    "fecha": "",
+    "version_documento": 1,
+    "procesado_por": "AI|HUMANO",
+    "validado": true
+  }
+}

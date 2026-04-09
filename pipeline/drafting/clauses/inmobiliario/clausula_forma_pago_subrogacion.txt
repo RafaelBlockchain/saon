@@ -1,0 +1,8 @@
+# CLAUSULA FORMA PAGO SUBROGACION
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_forma_pago_subrogacion.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

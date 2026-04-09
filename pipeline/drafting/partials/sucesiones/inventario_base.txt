@@ -1,0 +1,8 @@
+# INVENTARIO BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/sucesiones/inventario_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

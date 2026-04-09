@@ -1,0 +1,52 @@
+{
+  "tipo_documento": "Acción de Protección al Consumidor",
+  "jurisdiccion": "Consumidor",
+  "autoridad": "Superintendencia de Industria y Comercio - Delegatura para Asuntos Jurisdiccionales",
+  "secciones": {
+    "demandante": {
+      "nombre": "",
+      "numero_documento": "",
+      "lugar_expedicion": "",
+      "domicilio": "",
+      "apoderado": null
+    },
+    "demandado": {
+      "empresa": "",
+      "ciudad": ""
+    },
+    "hechos": [
+      ""
+    ],
+    "pretensiones": [
+      ""
+    ],
+    "juramento_estimatorio": {
+      "suma_total_pedida": 0,
+      "valores_detallados": [],
+      "justificacion": ""
+    },
+    "fundamentos_de_derecho": [
+      "Ley 1480 de 2011",
+      "Artículo 24 de la Ley 1564 de 2012"
+    ],
+    "pruebas": [
+      ""
+    ],
+    "cuantia": "Mínima cuantía (si supera 40 SMMLV requiere abogado)",
+    "notificaciones": {
+      "demandante": {
+        "direccion": "",
+        "ciudad": "",
+        "correo_electronico": "",
+        "telefono": "",
+        "celular": ""
+      },
+      "demandado": {
+        "direccion": "",
+        "ciudad": "",
+        "correo_electronico": ""
+      }
+    }
+  },
+  "fuente": "Plantilla extraída del archivo subido"
+}

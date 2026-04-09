@@ -1,0 +1,8 @@
+# CLAUSULA PRECIO CONTADO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_precio_contado.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

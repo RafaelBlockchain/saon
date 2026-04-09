@@ -1,0 +1,8 @@
+# ENCABEZADO ESCRITURA
+
+[PLANTILLA BASE]
+
+Archivo: partials/comunes/encabezado_escritura.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

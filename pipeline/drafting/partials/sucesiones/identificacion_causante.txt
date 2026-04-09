@@ -1,0 +1,8 @@
+# IDENTIFICACION CAUSANTE
+
+[PLANTILLA BASE]
+
+Archivo: partials/sucesiones/identificacion_causante.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

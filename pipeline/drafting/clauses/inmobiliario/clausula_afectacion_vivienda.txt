@@ -1,0 +1,8 @@
+# CLAUSULA AFECTACION VIVIENDA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_afectacion_vivienda.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

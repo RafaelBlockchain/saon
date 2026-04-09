@@ -1,0 +1,8 @@
+# CLAUSULA FORMA PAGO TRANSFERENCIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_forma_pago_transferencia.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# CLAUSULA LIQUIDACION SOCIEDAD
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_liquidacion_sociedad.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,8 @@
+# CLAUSULA FACULTADES ESPECIALES
+
+[PLANTILLA BASE]
+
+Archivo: clauses/poderes/clausula_facultades_especiales.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

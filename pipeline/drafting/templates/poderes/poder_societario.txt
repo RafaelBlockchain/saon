@@ -1,0 +1,8 @@
+# PODER SOCIETARIO
+
+[PLANTILLA BASE]
+
+Archivo: templates/poderes/poder_societario.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

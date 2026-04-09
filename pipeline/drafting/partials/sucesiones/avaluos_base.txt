@@ -1,0 +1,8 @@
+# AVALUOS BASE
+
+[PLANTILLA BASE]
+
+Archivo: partials/sucesiones/avaluos_base.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

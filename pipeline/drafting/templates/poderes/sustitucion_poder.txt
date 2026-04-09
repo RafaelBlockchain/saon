@@ -1,0 +1,8 @@
+# SUSTITUCION PODER
+
+[PLANTILLA BASE]
+
+Archivo: template/poderes/sustitucion_poder.txt
+Módulo: template
+
+{TODO: completar contenido jurídico/notarial correspondiente}

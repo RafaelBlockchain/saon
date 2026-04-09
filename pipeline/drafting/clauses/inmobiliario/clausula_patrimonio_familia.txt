@@ -1,0 +1,8 @@
+# CLAUSULA PATRIMONIO FAMILIA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_patrimonio_familia.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

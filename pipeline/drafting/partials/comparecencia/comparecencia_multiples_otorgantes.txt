@@ -1,0 +1,8 @@
+# COMPARECENCIA MULTIPLES OTORGANTES
+
+[PLANTILLA BASE]
+
+Archivo: partials/comparecencia/comparecencia_multiples_otorgantes.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

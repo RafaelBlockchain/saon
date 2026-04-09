@@ -1,0 +1,8 @@
+# CLAUSULA CANCELACION AFECTACION VIVIENDA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_cancelacion_afectacion_vivienda.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

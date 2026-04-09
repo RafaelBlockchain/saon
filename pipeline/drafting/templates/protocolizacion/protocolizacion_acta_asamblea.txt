@@ -1,0 +1,8 @@
+# PROTOCOLIZACION ACTA ASAMBLEA
+
+[PLANTILLA BASE]
+
+Archivo: templates/protocolizacion/protocolizacion_acta_asamblea.txt
+Módulo: templates
+
+{TODO: completar contenido jurídico/notarial correspondiente}

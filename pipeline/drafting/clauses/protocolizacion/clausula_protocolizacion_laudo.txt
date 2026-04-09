@@ -1,0 +1,8 @@
+# CLAUSULA PROTOCOLIZACION LAUDO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/protocolizacion/clausula_protocolizacion_laudo.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

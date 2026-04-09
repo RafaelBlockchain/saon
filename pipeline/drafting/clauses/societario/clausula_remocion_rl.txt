@@ -1,0 +1,8 @@
+# CLAUSULA REMOCION RL
+
+[PLANTILLA BASE]
+
+Archivo: clauses/societario/clausula_remocion_rl.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

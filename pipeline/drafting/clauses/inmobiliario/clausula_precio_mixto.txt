@@ -1,0 +1,8 @@
+# CLAUSULA PRECIO MIXTO
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_precio_mixto.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

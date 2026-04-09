@@ -1,0 +1,8 @@
+# CLAUSULA VISITAS
+
+[PLANTILLA BASE]
+
+Archivo: clauses/familia/clausula_visitas.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

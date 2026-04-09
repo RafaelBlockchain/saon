@@ -1,0 +1,8 @@
+# COMPARECENCIA PERSONA JURIDICA
+
+[PLANTILLA BASE]
+
+Archivo: partials/comparecencia/comparecencia_persona_juridica.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

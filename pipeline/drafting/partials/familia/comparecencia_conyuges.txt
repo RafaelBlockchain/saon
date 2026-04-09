@@ -1,0 +1,8 @@
+# COMPARECENCIA CONYUGES
+
+[PLANTILLA BASE]
+
+Archivo: partials/familia/comparecencia_conyuges.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

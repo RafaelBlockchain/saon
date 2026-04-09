@@ -1,0 +1,8 @@
+# LECTURA OTORGAMIENTO CON INTERPRETE
+
+[PLANTILLA BASE]
+
+Archivo: partials/cierre/lectura_otorgamiento_con_interprete.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

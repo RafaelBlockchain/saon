@@ -1,0 +1,8 @@
+# CLAUSULA TRADICION DIFERIDA
+
+[PLANTILLA BASE]
+
+Archivo: clauses/inmobiliario/clausula_tradicion_diferida.txt
+Módulo: clauses
+
+{TODO: completar contenido jurídico/notarial correspondiente}

@@ -1,0 +1,18 @@
+{
+  "tipo": "demanda",
+  "demandante": {
+    "nombre": "",
+    "identificacion": "",
+    "direccion": "",
+    "telefono": "",
+    "email": ""
+  },
+  "actos_demandados": [],
+  "hechos": [],
+  "normas_violadas": [],
+  "concepto_violacion": "",
+  "pretension": "",
+  "pruebas": [],
+  "anexos": [],
+  "notificaciones": {}
+}

@@ -1,0 +1,8 @@
+# ACEPTACION GENERAL
+
+[PLANTILLA BASE]
+
+Archivo: partials/cierre/aceptacion_general.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}

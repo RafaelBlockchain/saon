@@ -1,0 +1,8 @@
+# ANEXOS GENERALES
+
+[PLANTILLA BASE]
+
+Archivo: partials/comunes/anexos_generales.txt
+Módulo: partials
+
+{TODO: completar contenido jurídico/notarial correspondiente}
