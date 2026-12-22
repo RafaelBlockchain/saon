@@ -2,7 +2,7 @@
 SAON es el "Sistema Automático Operativo Notarial". Plataforma Inteligente de Gestión, Estructuración y generación de escrituras públicas, basado en casos jurídicos estandarizados. Optimiza la productividad, reduce errores y preserva la función notarial mediante control humano, trazabilidad completa y aprendizaje continuo seguro. 
 SAON — Descripción Técnica
 ¿Qué es SAON?
-
+   
 SAON es una plataforma de procesamiento documental jurídico-notarial asistido por IA y reglas estructuradas, diseñada para ingestar, interpretar, validar, anonimizar y transformar documentos notariales en información utilizable, verificable y operativamente accionable.
 
 En términos técnicos, SAON fue creado para resolver un problema crítico del ecosistema notarial:
